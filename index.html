@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Watershed Dashboard</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+
+  <!-- Year Selector -->
+  <div id="yearSelector">
+    <label for="yearSelect">Select Year:</label>
+    <select id="yearSelect">
+        <option value="AET_2014">AET 2014</option>
+        <option value="AET_2015">AET 2015</option>
+        <option value="AET_2016">AET 2016</option>
+        <option value="AET_2017">AET 2017</option>
+        <option value="AET_2018">AET 2018</option>
+        <option value="AET_2019">AET 2019</option>
+        <option value="AET_2020">AET 2020</option>
+        <option value="AET_2021">AET 2021</option>
+    </select>
+  </div>
+
+  <!-- Layer Toggles -->
+  <div id="layerControls">
+    <strong>Layers</strong><br><br>
+    <label><input type="checkbox" id="cadastralToggle"> Cadastral</label>
+    <label><input type="checkbox" id="DrainageToggle"> Drainage</label>
+    <label><input type="checkbox" id="GeomorphToggle"> Geomorphology</label>
+    <label><input type="checkbox" id="LithoToggle"> Lithology</label>
+    <label><input type="checkbox" id="LULCToggle"> LULC</label>
+    <label><input type="checkbox" id="mwsToggle"> Microwatersheds</label>         
+    <label><input type="checkbox" id="SoilToggle"> Soil</label>
+    <label><input type="checkbox" id="SlopeToggle"> Slope</label>
+    <label><input type="checkbox" id="AquiToggle"> Total Aquifer Thickness</label>
+  </div>
+
+  
+  <button id="runQC">Run QC</button>
+
+
+
+
+  <!-- Map Container -->
+  <div id="map"></div>
+
+  <!-- Info Panel -->
+  <div id="infoPanel">
+    <h3>Cadastral Parcel Info</h3>
+    <div id="parcelDetails">Click a polygon to see details</div>
+  </div>
+
+  <!-- Leaflet and Plugins -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="libs/leaflet-geotiff.js"></script>
+  <script src="libs/leaflet-geotiff-plotty.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.2/papaparse.min.js"></script>
+  <script src="https://unpkg.com/@turf/turf@7/turf.min.js"></script>
+  <script src="node_modules/martinez-polygon-clipping/dist/martinez.min.js"></script>
+
+  <!-- Your Custom Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>

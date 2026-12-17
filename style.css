@@ -1,0 +1,117 @@
+/* --------------------------------------------------
+   GLOBAL STYLES
+-------------------------------------------------- */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+  background-color: #eef1f4;
+  color: #2d3436;
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease;
+}
+
+.leaflet-control-zoom {
+  margin-top: 20px !important;
+  left: 1200px;
+}
+
+
+/* --------------------------------------------------
+   MAP + SIDE INFO PANEL
+-------------------------------------------------- */
+#map {
+  width: 72%;
+  height: 100vh;
+  float: left;
+}
+
+/* Elegant side info panel */
+#infoPanel {
+  width: 28%;
+  height: 100vh;
+  float: right;
+  padding: 25px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-left: 1px solid #dcdcdc;
+  overflow-y: auto;
+
+  /* Smooth shadow / slight elevation */
+  box-shadow: -4px 0 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Panel title */
+#infoPanel h3 {
+  margin: 0 0 15px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222f3e;
+  border-bottom: 2px solid #e5e5e5;
+  padding-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+/* Parcel details text */
+#parcelDetails {
+  margin-top: 15px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #3d3d3d;
+}
+
+/* --------------------------------------------------
+   LAYER CONTROL BOX
+-------------------------------------------------- */
+#layerControls {
+  position: absolute;
+  top: 80px;
+  left: 20px;
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 10px;
+
+  /* Soft frosted-glass style shadow */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+
+  font-size: 14px;
+  z-index: 1000;
+  border: 1px solid #e3e3e3;
+}
+
+/* Labels look cleaner */
+#layerControls label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Stylish checkboxes */
+#layerControls input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+/* --------------------------------------------------
+   YEAR DROPDOWN SELECTOR
+-------------------------------------------------- */
+
+#yearSelector {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+  font-size: 14px;
+}
+
+
+
+
